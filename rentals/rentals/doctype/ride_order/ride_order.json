@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "FORMAT:RO-{MM}-{YYYY}-{##}",
+ "creation": "2026-06-12 12:39:55.883131",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer_name",
+  "customer_number",
+  "pickup_time",
+  "vehicle",
+  "column_break_ysxh",
+  "status",
+  "pickup_address",
+  "section_break_qewx",
+  "table_blqu",
+  "section_break_ipic",
+  "rate",
+  "column_break_aekj",
+  "total_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Customer Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer_number",
+   "fieldtype": "Phone",
+   "in_list_view": 1,
+   "label": "Customer Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "pickup_time",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Pickup Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ysxh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pickup_address",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Pickup Address",
+   "reqd": 1
+  },
+  {
+   "default": "New",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "New\nAccepted\nRejected",
+   "reqd": 1
+  },
+  {
+   "fieldname": "vehicle",
+   "fieldtype": "Link",
+   "label": "Vehicle",
+   "options": "Vehicle",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_qewx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table_blqu",
+   "fieldtype": "Table",
+   "options": "Ride Booking Item"
+  },
+  {
+   "fieldname": "section_break_ipic",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Link",
+   "label": "Rate",
+   "options": "Ride Booking"
+  },
+  {
+   "fieldname": "column_break_aekj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Link",
+   "label": "Total Amount",
+   "options": "Ride Booking"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-06-16 21:39:45.223083",
+ "modified_by": "Administrator",
+ "module": "Rentals",
+ "name": "Ride Order",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

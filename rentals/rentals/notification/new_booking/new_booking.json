@@ -1,0 +1,31 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "creation": "2026-06-15 16:47:22.800728",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Ride Order",
+ "enabled": 0,
+ "event": "New",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "Hey, new booking has arrived\n<a href=\"http://adi.cabs:8000/app\">Click here to view</a>",
+ "message_type": "HTML",
+ "modified": "2026-06-17 12:59:42.126615",
+ "modified_by": "Administrator",
+ "module": "Rentals",
+ "name": "New Booking",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "receiver_by_role": "System Manager"
+  }
+ ],
+ "send_system_notification": 1,
+ "send_to_all_assignees": 0,
+ "sender": "Adityanaik243",
+ "sender_email": "adityanaik243@gmail.com",
+ "subject": "{{ doc.customer_name}} booked a Vehicle"
+}
